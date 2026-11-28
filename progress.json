@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:14:27.043Z",
+  "generated_at": "2026-11-28T14:18:12.797Z",
   "items": {
     "problem:5": {
       "kind": "problem",
@@ -146,6 +146,19 @@
       "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
       "first_solved_at": "2026-11-28T14:14:26.592Z",
       "last_pushed_at": "2026-11-28T14:14:26.592Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-11-28T14:18:12.458Z",
+      "last_pushed_at": "2026-11-28T14:18:12.458Z",
       "language": "python",
       "lines": 6
     }
