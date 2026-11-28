@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:07:23.320Z",
+  "generated_at": "2026-11-28T14:07:25.865Z",
   "items": {
     "problem:5": {
       "kind": "problem",
@@ -112,7 +112,7 @@
       "url": "https://www.deep-ml.com/math-problems/24",
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-09-11T07:13:53.987Z",
-      "last_pushed_at": "2026-09-11T07:13:53.987Z"
+      "last_pushed_at": "2026-11-28T14:07:25.861Z"
     },
     "math:32": {
       "kind": "math",
@@ -123,7 +123,18 @@
       "url": "https://www.deep-ml.com/math-problems/32",
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-09-11T07:19:57.477Z",
-      "last_pushed_at": "2026-09-11T07:19:57.477Z"
+      "last_pushed_at": "2026-11-28T14:07:25.861Z"
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-11-28T14:07:25.861Z",
+      "last_pushed_at": "2026-11-28T14:07:25.861Z"
     }
   }
 }
